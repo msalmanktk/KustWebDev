@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KUST - Web Development Lab 08</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar Updated: Brand left par, Links right par -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container d-flex justify-content-between w-100">
+        <!-- Brand Name -->
+        <a class="navbar-brand fw-bold" href="#">
+          <i class="bi bi-code-slash me-1"></i> KUST WebDev
+        </a>
+
+        <!-- Navbar Links -->
+        <div id="navbarContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+            <!-- Dropdown Menu -->
+            <li class="nav-item">
+              <a class="nav-link" href="#">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-section">
+      <div class="container">
+        <h1 class="display-4 fw-bold mb-3">Building Responsive Websites</h1>
+        <p class="lead mb-4">
+          Creating a modern, mobile-first layout using Bootstrap 5 grid system
+          and components.
+        </p>
+        <a
+          href="#cards-section"
+          class="btn btn-light btn-lg text-primary fw-bold"
+          >Explore Features</a
+        >
+      </div>
+    </header>
+
+    <section id="cards-section" class="container my-5 py-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Our Core Services</h2>
+        <p class="text-muted">
+          Here are the three main areas we focus on during our web development
+          journey.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-12 col-md-4">
+          <div class="card h-100 border-0">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              class="card-img-top"
+              alt="Web Development"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">
+                <i class="bi bi-laptop text-primary me-2"></i>Web Development
+              </h5>
+              <p class="card-text text-muted">
+                Learn how to build robust, scalable, and fast websites using
+                HTML, CSS, JavaScript, and Bootstrap.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-md-4">
+          <div class="card h-100 border-0">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              class="card-img-top"
+              alt="Data Analytics"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">
+                <i class="bi bi-bar-chart text-success me-2"></i>Data Analytics
+              </h5>
+              <p class="card-text text-muted">
+                Understand user behavior and improve your website's performance
+                by integrating powerful analytics tools.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-md-4">
+          <div class="card h-100 border-0">
+            <img
+              src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              class="card-img-top"
+              alt="UI UX Design"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">
+                <i class="bi bi-palette text-danger me-2"></i>UI/UX Design
+              </h5>
+              <p class="card-text text-muted">
+                Create beautiful and user-friendly interfaces that provide an
+                exceptional experience across all devices.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <!-- Contact Info -->
+          <div class="col-md-6 mb-4 mb-md-0">
+            <h5 class="fw-bold mb-3">
+              <i class="bi bi-info-circle me-2"></i>Contact Information
+            </h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <i class="bi bi-geo-alt me-2"></i> KUST, Kohat, Khyber
+                Pakhtunkhwa
+              </li>
+              <li class="mb-2">
+                <i class="bi bi-envelope me-2"></i> info@kust.edu.pk
+              </li>
+              <li class="mb-2">
+                <i class="bi bi-telephone me-2"></i> +92 123 4567890
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="border-secondary mt-4" />
+        <p class="text-center text-muted mb-0">
+          &copy; 2026 KUST Web Development Lab. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle (Includes Popper for Dropdowns) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
